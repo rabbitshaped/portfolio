@@ -5,18 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Frontend developer portfolio for Ira Baraton, a web developer and illustrator based in Finland.">
+    content="Frontend developer portfolio for Ira Baraton, a web developer and illustrator based in Toulouse.">
   <title>Ira Baraton | Frontend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-glow" aria-hidden="true"></div>
   <div class="cursor-glow" aria-hidden="true"></div>
 
   <header class="site-header">
@@ -26,97 +27,59 @@
         <span>Ira Baraton</span>
       </a>
       <div class="nav-links">
-        <a href="#focus">Focus</a>
         <a href="#work">Work</a>
+        <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero section-pad" id="top">
+  <main id="main" tabindex="-1">
+    <section class="hero section-pad">
       <div class="hero-grid">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Frontend / Full-stack Developer</p>
-          <h1>I build playful interfaces with <span class="salmon">thoughtful</span> engineering.</h1>
+          <p class="eyebrow">Frontend Developer</p>
+          <h1>I build <span class="salmon">playful</span> interfaces.</h1>
           <p class="hero-intro">
             Hi, I'm Ira. I have a habit of turning perfectly ordinary ideas into slightly unusual projects.
           </p>
           <div class="hero-actions" aria-label="Primary actions">
-            <a class="button button-primary" href="mailto:rabbitshaped@gmail.com">Contact me</a>
-            <a class="button button-secondary" href="#work">View work</a>
+            <a class="button button-primary" href="#work">View work</a>
+            <a class="button button-secondary" href="#contact">Contact me</a>
           </div>
         </div>
 
-        <div class="portrait-panel reveal" style="--delay: 100ms">
-          <div class="portrait-orbit" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-          <img src="./ira_baraton.png" alt="Portrait of Ira Baraton" class="portrait">
-          <!-- <div class="status-card">
-            <span class="status-dot" aria-hidden="true"></span>
-            Available for frontend projects
-          </div> -->
+        <div class="portrait-panel">
+          <img src="./ira_baraton.png" alt="Portrait of Ira Baraton" class="portrait" width="459" height="457">
+          <svg class="portrait-doodles" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+              <path stroke-width="1.35" d="M44 10C40 4 37-8 40-14C44-22 49-12 49-5C49 0 47 7 46 10Z"/>
+              <path stroke-width="1.3" d="M55 11C57 1 65-12 70-10C77-7 67 6 57 12Z"/>
+              <path stroke-width=".65" d="M79 24l.5 5m-2.8-2.5 5-.4m3.1-5.1.2 3m-1.6-1.4 3-.3"/>
+            </g>
+          </svg>
         </div>
-      </div>
-    </section>
-
-    <section class="intro-strip reveal" aria-label="Portfolio summary">
-      <p>
-        I care about the little things: interactions that feel natural, interfaces with <span
-          class="lavender">personality</span>, and code that's still enjoyable to maintain.
-      </p>
-    </section>
-
-    <section class="section-pad" id="focus">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Frontend focus</p>
-        <h2>What I build</h2>
-        <p>
-          Most software works.<br />
-          I like building software people remember.
-        </p>
-      </div>
-
-      <div class="card-grid focus-grid">
-        <article class="feature-card reveal">
-          <span class="card-icon" aria-hidden="true">01</span>
-          <h3>React interfaces</h3>
-          <p>From dashboards to note apps, I enjoy building interfaces that feel fast, responsive, and satisfying to
-            use.
-          </p>
-        </article>
-        <article class="feature-card reveal" style="--delay: 80ms">
-          <span class="card-icon" aria-hidden="true">02</span>
-          <h3>Node & Express apps</h3>
-          <p>Authentication, APIs, databases, and all the plumbing that lets the frontend stay simple.</p>
-        </article>
-        <article class="feature-card reveal" style="--delay: 160ms">
-          <span class="card-icon" aria-hidden="true">03</span>
-          <h3>Data-driven projects</h3>
-          <p>Turning messy data into interfaces that people can actually understand.</p>
-        </article>
       </div>
     </section>
 
     <section class="section-pad work-section" id="work">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Selected work</p>
-        <h2>Things I couldn't resist making</h2>
+      <div class="section-heading">
+        <h2>Selected Work</h2>
       </div>
 
       <div class="project-list">
 
         <!-- Majo Memo -->
-        <article class="project-card reveal">
-          <div class="project-thumb" data-gallery="majoMemo">
-            <button class="gallery-arrow gallery-prev" type="button">←</button>
-            <div class="gallery-track"></div>
-            <button class="gallery-arrow gallery-next" type="button">→</button>
-            <button class="gallery-expand" type="button">⤢</button>
+        <article class="project-card">
+          <div class="project-thumb" data-gallery="majoMemo" role="group" aria-label="Majo Memo gallery">
+            <div class="gallery-track"><img src="./images/majo-memo_01.png" alt="Majo Memo light mode"></div>
+            <div class="gallery-controls" hidden>
+              <button class="gallery-prev" type="button" aria-label="Previous preview">&lsaquo;</button>
+              <button class="gallery-next" type="button" aria-label="Next preview">&rsaquo;</button>
+              <span class="gallery-status" role="status"></span>
+              <button class="gallery-expand" type="button" aria-haspopup="dialog">Enlarge</button>
+            </div>
           </div>
 
           <div class="project-content">
@@ -134,21 +97,22 @@
 
             </ul>
             <div class="project-links">
-              <a href="https://majo-memo.onrender.com/" aria-label="Live project link">Live site</a>
-              <a href="https://github.com/rabbitshaped/majo-memo" aria-label="Source code link">Source</a>
+              <a href="https://majo-memo.onrender.com/">Live site</a>
+              <a href="https://github.com/rabbitshaped/majo-memo">Source</a>
             </div>
           </div>
         </article>
 
         <!-- Secret archive -->
-        <article class="project-card reveal">
-          <div class="project-thumb" data-gallery="secretArchive">
-            <button class="gallery-arrow gallery-prev" type="button">←</button>
-
-            <div class="gallery-track"></div>
-
-            <button class="gallery-arrow gallery-next" type="button">→</button>
-            <button class="gallery-expand" type="button">⤢</button>
+        <article class="project-card">
+          <div class="project-thumb" data-gallery="secretArchive" role="group" aria-label="Secret Archive gallery">
+            <div class="gallery-track"><img src="./images/secret-archive_01.jpg" alt="Secret Archive start screen"></div>
+            <div class="gallery-controls" hidden>
+              <button class="gallery-prev" type="button" aria-label="Previous preview">&lsaquo;</button>
+              <button class="gallery-next" type="button" aria-label="Next preview">&rsaquo;</button>
+              <span class="gallery-status" role="status"></span>
+              <button class="gallery-expand" type="button" aria-haspopup="dialog">Enlarge</button>
+            </div>
           </div>
 
           <div class="project-content">
@@ -166,22 +130,22 @@
               <li>EJS</li>
             </ul>
             <div class="project-links">
-              <!-- <a href="#" aria-label="Add live experiment link">Live site</a> -->
-              <a href="https://github.com/rabbitshaped/secret-archive" aria-label="Source code link">Source</a>
+              <a href="https://github.com/rabbitshaped/secret-archive">Source</a>
             </div>
           </div>
         </article>
 
 
         <!-- Croak and Chatter -->
-        <article class="project-card reveal">
-          <div class="project-thumb" data-gallery="croakAndChatter">
-            <button class="gallery-arrow gallery-prev" type="button">←</button>
-
-            <div class="gallery-track"></div>
-
-            <button class="gallery-arrow gallery-next" type="button">→</button>
-            <button class="gallery-expand" type="button">⤢</button>
+        <article class="project-card">
+          <div class="project-thumb" data-gallery="croakAndChatter" role="group" aria-label="Croak &amp; Chatter gallery">
+            <div class="gallery-track"><img src="./images/croak-and-chatter_01.png" alt="Croak and Chatter main screen"></div>
+            <div class="gallery-controls" hidden>
+              <button class="gallery-prev" type="button" aria-label="Previous preview">&lsaquo;</button>
+              <button class="gallery-next" type="button" aria-label="Next preview">&rsaquo;</button>
+              <span class="gallery-status" role="status"></span>
+              <button class="gallery-expand" type="button" aria-haspopup="dialog">Enlarge</button>
+            </div>
           </div>
 
           <div class="project-content">
@@ -196,8 +160,8 @@
               <li>EJS</li>
             </ul>
             <div class="project-links">
-              <a href="https://croak-and-chatter.onrender.com/" aria-label="Live experiment link">Live site</a>
-              <a href="https://github.com/rabbitshaped/croak-and-chatter" aria-label="Source code link">Source</a>
+              <a href="https://croak-and-chatter.onrender.com/">Live site</a>
+              <a href="https://github.com/rabbitshaped/croak-and-chatter">Source</a>
             </div>
           </div>
         </article>
@@ -205,14 +169,19 @@
       </div>
     </section>
 
+        <section class="section-pad about-section" id="about">
+      <h2>About</h2>
+      <p>I'm a frontend developer and illustrator based in Toulouse. I care about interactions that feel
+        natural, interfaces with personality, and code that's enjoyable to maintain.</p>
+    </section>
+
     <section class="section-pad split-section" id="skills">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Skills</p>
-        <h2>Code first. Personality always invited.</h2>
+      <div class="section-heading">
+        <h2>Skills</h2>
       </div>
 
       <div class="skill-columns">
-        <article class="skill-panel reveal">
+        <article class="skill-panel">
           <h3>Frontend Development</h3>
           <ul>
             <li>React</li>
@@ -222,7 +191,7 @@
             <li>Animation</li>
           </ul>
         </article>
-        <article class="skill-panel reveal" style="--delay: 100ms">
+        <article class="skill-panel">
           <h3>Backend & Data</h3>
           <ul>
             <li>Node.js</li>
@@ -232,7 +201,7 @@
             <li>Authentication</li>
           </ul>
         </article>
-        <article class="skill-panel reveal" style="--delay: 200ms">
+        <article class="skill-panel">
           <h3>Design & UX</h3>
           <ul>
             <li>Visual systems</li>
@@ -244,30 +213,13 @@
       </div>
     </section>
 
-    <section class="section-pad work-method reveal">
-      <div>
-        <p class="eyebrow">How I work</p>
-        <h2>Clarity and charm where it counts.</h2>
-      </div>
-      <p>
-        I don't add animation because it's trendy, or illustrations because they're cute. Every design choice should
-        help
-        someone understand, enjoy, or remember the product a little more. If something only looks impressive, it's
-        probably not
-        finished yet.
-      </p>
-    </section>
-
     <section class="contact-section section-pad" id="contact">
-      <div class="contact-panel reveal">
-        <p class="eyebrow">Get in touch</p>
-        <h2>Looking for someone who cares as much about the experience as the implementation?</h2>
-        <p>
-          I'm especially interested in products that leave room for thoughtful interactions, playful ideas, or simply
-          doing the
-          small things well.
-        </p>
-        <a class="button button-primary" href="mailto:ira.baraton@gmail.com">Contact me</a>
+      <div class="contact-panel">
+        <h2>Get in touch</h2>
+        <div class="project-links">
+          <a href="mailto:ira.baraton@gmail.com">Email me</a>
+          <a href="https://github.com/rabbitshaped">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
@@ -277,45 +229,28 @@
     <a href="#top">Back to top</a>
   </footer>
 
-  <div class="lightbox" id="lightbox" hidden>
-    <button class="lightbox-close" type="button">×</button>
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged project preview">
+    <form method="dialog" class="lightbox-toolbar">
+      <button class="lightbox-close" type="submit" autofocus>Close</button>
+    </form>
     <div class="lightbox-media" id="lightbox-media"></div>
-  </div>
+  </dialog>
 
   <script>
-    const revealItems = document.querySelectorAll(".reveal");
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    if (prefersReducedMotion) {
-      revealItems.forEach((item) => item.classList.add("is-visible"));
-    } else {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.16 });
-
-      revealItems.forEach((item) => observer.observe(item));
-    }
-
     const cursorGlow = document.querySelector(".cursor-glow");
-    const canUsePointer = window.matchMedia("(pointer: fine)").matches;
+    const canUseCursorGlow = window.matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)");
 
-    if (cursorGlow && canUsePointer && !prefersReducedMotion) {
-      window.addEventListener("pointermove", (event) => {
-        cursorGlow.style.setProperty("--x", `${event.clientX}px`);
-        cursorGlow.style.setProperty("--y", `${event.clientY}px`);
-      });
-    }
+    window.addEventListener("pointermove", (event) => {
+      if (!canUseCursorGlow.matches || event.pointerType === "touch") return;
+      cursorGlow.style.setProperty("--x", event.clientX + "px");
+      cursorGlow.style.setProperty("--y", event.clientY + "px");
+    });
 
     const galleries = {
       croakAndChatter: [
         { type: "image", src: "./images/croak-and-chatter_01.png", alt: "Croak and Chatter main screen" },
         { type: "image", src: "./images/croak-and-chatter_02.png", alt: "Croak and Chatter pond rules screen" },
-        { type: "video", src: "./images/croak-and-chatter_video_01.mp4", alt: "Majo Memo demo" },
+        { type: "video", src: "./images/croak-and-chatter_video_01.mp4", alt: "Croak and Chatter demo" },
       ],
 
 
@@ -338,76 +273,53 @@
       ],
     };
 
+    const lightbox = document.querySelector("#lightbox");
+    const lightboxMedia = document.querySelector("#lightbox-media");
+
     function createMedia(item) {
       if (item.type === "video") {
-        return `
-      <video autoplay muted loop playsinline>
-        <source src="${item.src}" type="video/mp4">
-      </video>
-    `;
+        return `<video controls muted loop playsinline preload="metadata" aria-label="${item.alt}">
+          <source src="${item.src}" type="video/mp4">
+        </video>`;
       }
 
       return `<img src="${item.src}" alt="${item.alt}">`;
     }
 
-    document.querySelectorAll("[data-gallery]").forEach((galleryElement) => {
-      const galleryName = galleryElement.dataset.gallery;
-      const media = galleries[galleryName];
-
-      if (!media || media.length === 0) return;
-
+    document.querySelectorAll("[data-gallery]").forEach((gallery) => {
+      const media = galleries[gallery.dataset.gallery];
+      const track = gallery.querySelector(".gallery-track");
+      const status = gallery.querySelector(".gallery-status");
       let currentIndex = 0;
 
-      const track = galleryElement.querySelector(".gallery-track");
-      const next = galleryElement.querySelector(".gallery-next");
-      const prev = galleryElement.querySelector(".gallery-prev");
-
-
-
-
       function render() {
-        track.innerHTML = createMedia(media[currentIndex]);
+        const item = media[currentIndex];
+        track.innerHTML = createMedia(item);
+        status.textContent = `${currentIndex + 1} / ${media.length} \u00b7 ${item.type === "video" ? "Video" : "Screenshot"}`;
       }
 
-      next.addEventListener("click", () => {
-        currentIndex = (currentIndex + 1) % media.length;
+      function move(step) {
+        currentIndex = (currentIndex + step + media.length) % media.length;
         render();
-      });
+      }
 
-      prev.addEventListener("click", () => {
-        currentIndex = (currentIndex - 1 + media.length) % media.length;
-        render();
-      });
-
-      const expand = galleryElement.querySelector(".gallery-expand");
-
-      expand.addEventListener("click", () => {
+      gallery.querySelector(".gallery-prev").addEventListener("click", () => move(-1));
+      gallery.querySelector(".gallery-next").addEventListener("click", () => move(1));
+      gallery.querySelector(".gallery-expand").addEventListener("click", () => {
+        track.querySelector("video")?.pause();
         lightboxMedia.innerHTML = createMedia(media[currentIndex]);
-        lightbox.hidden = false;
+        lightbox.showModal();
       });
 
       render();
-    });
-
-    const lightbox = document.querySelector("#lightbox");
-    const lightboxMedia = document.querySelector("#lightbox-media");
-    const lightboxClose = document.querySelector(".lightbox-close");
-
-    lightboxClose.addEventListener("click", () => {
-      lightbox.hidden = true;
-      lightboxMedia.innerHTML = "";
+      gallery.querySelector(".gallery-controls").hidden = false;
     });
 
     lightbox.addEventListener("click", (event) => {
-      if (event.target === lightbox) {
-        closeLightbox();
-      }
+      if (event.target === lightbox) lightbox.close();
     });
 
-    function closeLightbox() {
-      lightbox.hidden = true;
-      lightboxMedia.innerHTML = "";
-    }
+    lightbox.addEventListener("close", () => lightboxMedia.replaceChildren());
   </script>
 </body>
 
